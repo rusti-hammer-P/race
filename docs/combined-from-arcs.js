@@ -17,7 +17,8 @@
         { id: '2608', candidates: ['data/derby-data-2608.js'] },
         { id: '2609', candidates: ['data/derby-data-2609.js'] },
         { id: '2610', candidates: ['data/derby-data-2610.js'] },
-        { id: '2611', candidates: ['data/derby-data-2611.js'] }
+        { id: '2611', candidates: ['data/derby-data-2611.js'] },
+        { id: '2612', candidates: ['data/derby-data-2612.js'] }
         
     ];
     const arcBoundaries = [];
