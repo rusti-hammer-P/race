@@ -46,5 +46,29 @@ derbyRawData = [
         { "name": "SOMPO123", "date": "20261208", "price": 166213 },
         { "name": "VYM", "date": "20261208", "price": 173661 },
         { "name": "レバナス", "date": "20261208", "price": 150547 }
+    ],
+    [
+        { "name": "SPYD", "date": "20261209", "price": 183167 },
+        { "name": "S&P500", "date": "20261209", "price": 168420 },
+        { "name": "オルカン", "date": "20261209", "price": 167862 },
+        { "name": "全米株式", "date": "20261209", "price": 168836 },
+        { "name": "FANG+", "date": "20261209", "price": 163348 },
+        { "name": "SOX", "date": "20261209", "price": 166769 },
+        { "name": "ABB", "date": "20261209", "price": 163210 },
+        { "name": "SOMPO123", "date": "20261209", "price": 167413 },
+        { "name": "VYM", "date": "20261209", "price": 174571 },
+        { "name": "レバナス", "date": "20261209", "price": 153619 }
+    ],
+    [
+        { "name": "SPYD", "date": "20261210", "price": 183042 },
+        { "name": "S&P500", "date": "20261210", "price": 168654 },
+        { "name": "オルカン", "date": "20261210", "price": 168161 },
+        { "name": "全米株式", "date": "20261210", "price": 169151 },
+        { "name": "FANG+", "date": "20261210", "price": 164664 },
+        { "name": "SOX", "date": "20261210", "price": 172497 },
+        { "name": "ABB", "date": "20261210", "price": 163782 },
+        { "name": "SOMPO123", "date": "20261210", "price": 167777 },
+        { "name": "VYM", "date": "20261210", "price": 175012 },
+        { "name": "レバナス", "date": "20261210", "price": 155790 }
     ]
 ];

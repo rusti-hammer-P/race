@@ -13,6 +13,7 @@
     { id: "2609", label: "2026年9月", file: "data/chase-data-2609.js" },
     { id: "2610", label: "2026年10月", file: "data/chase-data-2610.js" },
     { id: "2611", label: "2026年11月", file: "data/chase-data-2611.js" },
+    { id: "2612", label: "2026年12月", file: "data/chase-data-2612.js" },
   ];
 
   const cache = new Map();
