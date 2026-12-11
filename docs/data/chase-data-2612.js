@@ -7,5 +7,9 @@ const darbyRawData = [
     [
         { "name": "レバナス", "date": "20261210", "price": 1316045 },
         { "name": "楽天VT", "date": "20261210", "price": 5882763 },
+    ],
+    [
+        { "name": "レバナス", "date": "20261211", "price": 1234831 },
+        { "name": "楽天VT", "date": "20261211", "price": 5720360 },
     ]
 ];
