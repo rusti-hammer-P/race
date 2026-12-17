@@ -118,5 +118,17 @@ derbyRawData = [
         { "name": "SOMPO123", "date": "20261216", "price": 160204 },
         { "name": "VYM", "date": "20261216", "price": 167307 },
         { "name": "レバナス", "date": "20261216", "price": 143263 }
+    ],
+    [
+        { "name": "SPYD", "date": "20261217", "price": 174680 },
+        { "name": "S&P500", "date": "20261217", "price": 163008 },
+        { "name": "オルカン", "date": "20261217", "price": 162119 },
+        { "name": "全米株式", "date": "20261217", "price": 163487 },
+        { "name": "FANG+", "date": "20261217", "price": 164294 },
+        { "name": "SOX", "date": "20261217", "price": 176139 },
+        { "name": "ABB", "date": "20261217", "price": 159117 },
+        { "name": "SOMPO123", "date": "20261217", "price": 161084 },
+        { "name": "VYM", "date": "20261217", "price": 168520 },
+        { "name": "レバナス", "date": "20261217", "price": 149007 }
     ]
 ];
