@@ -166,5 +166,41 @@ derbyRawData = [
         { "name": "SOMPO123", "date": "20261222", "price": 168002 },
         { "name": "VYM", "date": "20261222", "price": 174619 },
         { "name": "レバナス", "date": "20261222", "price": 167548 }
+    ],
+    [
+        { "name": "SPYD", "date": "20261223", "price": 177740 },
+        { "name": "S&P500", "date": "20261223", "price": 170651 },
+        { "name": "オルカン", "date": "20261223", "price": 168556 },
+        { "name": "全米株式", "date": "20261223", "price": 170801 },
+        { "name": "FANG+", "date": "20261223", "price": 175363 },
+        { "name": "SOX", "date": "20261223", "price": 181244 },
+        { "name": "ABB", "date": "20261223", "price": 165817 },
+        { "name": "SOMPO123", "date": "20261223", "price": 167777 },
+        { "name": "VYM", "date": "20261223", "price": 174798 },
+        { "name": "レバナス", "date": "20261223", "price": 163270 }
+    ],
+    [
+        { "name": "SPYD", "date": "20261224", "price": 178890 },
+        { "name": "S&P500", "date": "20261224", "price": 172253 },
+        { "name": "オルカン", "date": "20261224", "price": 169893 },
+        { "name": "全米株式", "date": "20261224", "price": 172396 },
+        { "name": "FANG+", "date": "20261224", "price": 177419 },
+        { "name": "SOX", "date": "20261224", "price": 184605 },
+        { "name": "ABB", "date": "20261224", "price": 167488 },
+        { "name": "SOMPO123", "date": "20261224", "price": 169253 },
+        { "name": "VYM", "date": "20261224", "price": 176390 },
+        { "name": "レバナス", "date": "20261224", "price": 167307 }
+    ],
+    [
+        { "name": "SPYD", "date": "20261225", "price": 180551 },
+        { "name": "S&P500", "date": "20261225", "price": 173550 },
+        { "name": "オルカン", "date": "20261225", "price": 171033 },
+        { "name": "全米株式", "date": "20261225", "price": 173675 },
+        { "name": "FANG+", "date": "20261225", "price": 178449 },
+        { "name": "SOX", "date": "20261225", "price": 183021 },
+        { "name": "ABB", "date": "20261225", "price": 168660 },
+        { "name": "SOMPO123", "date": "20261225", "price": 170432 },
+        { "name": "VYM", "date": "20261225", "price": 177817 },
+        { "name": "レバナス", "date": "20261225", "price": 168922 }
     ]
 ];
